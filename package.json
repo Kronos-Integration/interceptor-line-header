@@ -37,7 +37,7 @@
   },
   "dependencies": {
     "@kronos-integration/interceptor": "^13.5.4",
-    "z-schema": "12.9.0"
+    "z-schema": "12.9.1"
   },
   "devDependencies": {
     "ava": "^8.6.0",
